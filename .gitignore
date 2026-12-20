@@ -1,0 +1,14 @@
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+android/local.properties
+android/.gradle/
+android/key.properties
+*.jks
+*.keystore
+node_modules/
+dist/
+.env
+prisma/dev.db
+prisma/dev.db-journal
+*.log
